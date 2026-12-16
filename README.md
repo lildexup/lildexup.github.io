@@ -8,7 +8,7 @@ Open `index.html` in a browser. All assets are local. The page requires no build
 
 - `css/style.css` contains the layout, mobile navigation and print styles.
 - `images/stock-count.svg` illustrates the stock correction.
-- The two PNGs in `images/` show captured console output from the NeverLack Release build. They include scripted inputs.
+- The JPEG screenshot and PNG transcript in `images/` show captured console output from the NeverLack Release build. They include scripted inputs.
 - `assets/student-resume.pdf` contains the one-page résumé.
 
 ## Publishing
