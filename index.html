@@ -13,6 +13,7 @@
     <a class="brand" href="#home"><span class="mark" aria-hidden="true">DC</span> Dexter Clark</a>
     <nav aria-label="Main navigation">
       <a href="#about">About</a>
+      <a href="#skills">Skills</a>
       <a href="#projects">Projects</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -22,7 +23,7 @@
       <div>
         <p class="label">Computer science student &nbsp; / &nbsp; Full Sail University</p>
         <h1 id="hello">Hi, I’m<br>Dexter Clark<span>.</span></h1>
-        <p class="intro">I work in outbound shipping and build software in C++. My first inventory app tackles a familiar question. What happens when the count on the shelf doesn’t match the screen?</p>
+        <p class="intro">I work in outbound shipping and build tools in C++. What happens when the screen says eight rolls of tape but you can only find two? That’s the problem behind my first inventory app.</p>
         <div class="actions">
           <a class="button" href="#projects">Explore NeverLack <span aria-hidden="true">↓</span></a>
           <a class="link" href="assets/student-resume.pdf">Résumé <small>PDF</small></a>
@@ -38,23 +39,34 @@
           <p>Working with warehouse software gives me a reason to pay attention to small details. If a product ID is already taken, I want to know before I type its name, count and price. That’s a change I made in NeverLack.</p>
           <p>My goal is to develop software that people can count on at work. Right now I’m learning how to test file errors and make it easier to recover from a failed save.</p>
         </div>
-        <dl>
-          <div><dt>Languages</dt><dd>C++20, HTML, CSS</dd></div>
-          <div><dt>Tools</dt><dd>Visual Studio, MSBuild, Git and GitHub</dd></div>
-          <div><dt>Practice</dt><dd>Object-oriented design, debugging, input validation and regression testing</dd></div>
-        </dl>
+        <div id="skills">
+          <h2 class="label">Technical skills</h2>
+          <dl>
+            <div><dt>Languages</dt><dd>C++20, HTML, CSS</dd></div>
+            <div><dt>Tools</dt><dd>Visual Studio, MSBuild, Git and GitHub</dd></div>
+            <div><dt>Development</dt><dd>Classes, vectors, pointers, CSV file handling and input validation</dd></div>
+            <div><dt>Testing</dt><dd>Debugging, regression testing and recovery after a failed save</dd></div>
+          </dl>
+        </div>
       </div>
     </section>
     <section id="projects" class="container">
       <p class="label">Featured project &nbsp; / &nbsp; C++ console application</p>
       <h2>NeverLack Inventory Manager</h2>
-      <p class="overview">Check stock before picking an order. NeverLack lets a user find a product, correct a count and save the updated inventory for the next shift.</p>
+      <p class="overview">I built this C++ console application for warehouse teams checking stock before they pick an order. A user can find a product, correct a count and save the updated inventory for the next shift.</p>
+      <div class="actions project-links">
+        <a class="button" href="https://github.com/lildexup/NeverLackInventory">View source <span aria-hidden="true">↗</span></a>
+      </div>
       <div class="project-layout">
         <figure>
           <a href="images/search-and-report.jpeg" aria-label="Open the full-size search and low-stock console output">
             <img width="2310" height="1503" src="images/search-and-report.jpeg" alt="The search for tApE finds Blue Tape and Red Tape. A low-stock report after the update lists only Blue Tape with two rolls.">
           </a>
-          <figcaption>Release build with scripted inputs in gold. <a href="images/search-and-report.jpeg">Enlarge image <span aria-hidden="true">↗</span></a></figcaption>
+          <figcaption>Blue Tape test run · Scripted inputs appear in gold. <a href="images/search-and-report.jpeg">Enlarge image <span aria-hidden="true">↗</span></a></figcaption>
+          <details>
+            <summary>Read the test results</summary>
+            <p>Searching for <code>tApE</code> found 8 rolls of Blue Tape and 12 of Red Tape. After I corrected Blue Tape to 2, the low-stock report showed only Blue Tape at a threshold of 2. That confirmed the report includes items exactly at the limit.</p>
+          </details>
         </figure>
         <div>
           <h3>What you can do</h3>
@@ -65,23 +77,24 @@
             <li>Correct a count, save it to CSV and reopen the file on your next visit.</li>
           </ul>
           <p class="tech">C++20 &nbsp;·&nbsp; Visual Studio &nbsp;·&nbsp; GitHub Projects</p>
+          <p>I separated the work across three classes. <code>Application</code> reads the menu choice, <code>Inventory</code> looks up the product and <code>Item</code> holds its quantity. Following that path helped me find where to catch a duplicate ID before the user enters the rest of the product details.</p>
         </div>
       </div>
       <article class="case">
         <p class="label">A test that mattered</p>
-        <h3>What if a save fails halfway through a stock correction?</h3>
+        <h3>Can a user recover a stock correction after a failed save?</h3>
         <p>The file said eight rolls. The shelf held two. Writing directly to the original file could put the last good count at risk. NeverLack writes to a temporary file first and replaces the original only after that write succeeds.</p>
-        <p>In a test folder, a directory with the temporary file’s name blocked the save. The original still held eight, and the app kept the edit in memory. After the obstruction was removed, a retry saved two. Restarting the program confirmed it.</p>
-        <p>I learned to check both sides of the failure. What stayed on disk, and could the user recover the change without typing it again?</p>
+        <p>In a separate test folder, I blocked the save by creating a directory named <code>inventory.csv.tmp</code>. The original file still held eight and the app kept my edit in memory. I renamed the directory and chose Exit again to retry the save. When I reopened NeverLack, it showed two rolls.</p>
+        <p>I learned to test what a user can do after an error. Keeping the app open gave me a chance to save the correction without entering it twice.</p>
         <div class="actions">
-          <a class="button" href="https://github.com/lildexup/NeverLackInventory">View source <span aria-hidden="true">↗</span></a>
+          <a class="button" href="https://github.com/lildexup/NeverLackInventory/blob/main/docs/Milestone4.md">Read the test notes <span aria-hidden="true">↗</span></a>
           <a class="link" href="images/save-and-restart.png">See the restart test</a>
         </div>
       </article>
     </section>
     <section id="contact">
       <div class="container">
-        <p class="label">Contact</p>
+        <p class="label">Contact &nbsp; / &nbsp; Dexter Clark</p>
         <h2>Let’s talk about software.</h2>
         <p>I’m interested in C++ projects, testing and tools for warehouse teams.</p>
         <div class="actions">

@@ -44,7 +44,7 @@ small { margin-left: .2rem; }
 header, nav, .brand, .actions, .button, footer { display: flex; align-items: center; }
 header, footer { justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding-block: 1.5rem; }
 header { border-bottom: 1px solid var(--line); }
-nav { gap: clamp(1rem, 3.1vw, 2.4rem); }
+nav { gap: clamp(1rem, 3.1vw, 2.4rem); flex-wrap: wrap; }
 nav a, .brand { text-decoration: none; color: var(--ink); }
 nav a { font-size: 1rem; }
 nav a:hover, .brand:hover { text-decoration: underline; }
@@ -86,15 +86,23 @@ section { padding-block: var(--unit); }
 .link { gap: .4rem; }
 /* Skills and case study */
 #about { background: var(--pale); }
+#skills { scroll-margin-top: 2rem; }
+#skills .label { margin-bottom: .65rem; }
 dl { border-top: 1px solid var(--line); }
 dl div { padding: 1.05rem 0; border-bottom: 1px solid var(--line); }
 dd { margin: .22rem 0 0; color: var(--ink); }
 .overview { max-width: 65ch; }
+.project-links { margin-top: 1.6rem; }
 .project-layout { margin-block: 2.8rem; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 4.5%; }
 figure a { display: block; }
 figure img { border-radius: .55rem; }
 figcaption { margin-top: .65rem; font-size: .9rem; }
 figcaption a { margin-left: .15rem; display: inline; }
+details { margin-top: 1rem; border-top: 1px solid var(--line); font-size: 1rem; }
+summary { color: var(--green); cursor: pointer; padding: .8rem 0; font-weight: 650; }
+summary:hover { text-decoration: underline; text-underline-offset: .25em; }
+summary:focus-visible { outline: 3px solid #c44519; outline-offset: 3px; }
+code { font: 600 .94em Consolas, "Courier New", monospace; color: var(--ink); }
 ul { padding-left: 1.3rem; }
 li { padding-left: .25rem; margin-bottom: .6rem; line-height: 1.45; }
 li::marker { color: var(--green); }
@@ -107,6 +115,7 @@ li::marker { color: var(--green); }
 #contact .label { color: var(--gold); }
 #contact .button { background: var(--gold); color: var(--ink); }
 #contact .button:hover { background: #ffdf9a; }
+#contact a:focus-visible { outline-color: var(--gold); }
 footer { font-size: .94rem; }
 @media (max-width: 52rem) {
   .hero, .project-layout, .split { grid-template-columns: 1fr; gap: 2.2rem; }
@@ -115,7 +124,8 @@ footer { font-size: .94rem; }
 }
 @media (max-width: 33rem) {
   header { align-items: flex-start; flex-direction: column; gap: 1rem; padding-block: 1.15rem; }
-  nav { justify-content: space-between; width: 100%; }
+  nav { justify-content: space-between; width: 100%; gap: .3rem .75rem; }
+  nav a { display: inline-flex; align-items: center; min-height: 2.75rem; font-size: .96rem; }
   h1 { font-size: clamp(2.75rem, 13.8vw, 4.6rem); }
   body { font-size: 1rem; }
   .actions { gap: .8rem 1.25rem; }
