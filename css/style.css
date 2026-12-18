@@ -93,6 +93,7 @@ dl div { padding: 1.05rem 0; border-bottom: 1px solid var(--line); }
 dd { margin: .22rem 0 0; color: var(--ink); }
 .overview { max-width: 65ch; }
 .project-links { margin-top: 1.6rem; }
+.demo-note { max-width: 72ch; margin-top: 1.25rem; }
 .project-layout { margin-block: 2.8rem; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 4.5%; }
 figure a { display: block; }
 figure img { border-radius: .55rem; }
