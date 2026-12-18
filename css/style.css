@@ -115,6 +115,7 @@ li::marker { color: var(--green); }
 #contact .label { color: var(--gold); }
 #contact .button { background: var(--gold); color: var(--ink); }
 #contact .button:hover { background: #ffdf9a; }
+#contact .email { max-width: 100%; padding-inline: 1rem; }
 #contact a:focus-visible { outline-color: var(--gold); }
 footer { font-size: .94rem; }
 @media (max-width: 52rem) {
