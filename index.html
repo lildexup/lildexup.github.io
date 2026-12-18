@@ -1,162 +1,112 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Student developer portfolio">
-    <title>Student Name | Developer Portfolio</title>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Dexter Clark, computer science student at Full Sail University. See how NeverLack, a C++ inventory manager, handles stock corrections and failed saves.">
+  <title>Dexter Clark | C++ developer portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <header class="site-header">
-        <div class="container nav-wrapper">
-            <a class="site-title" href="#home">Student Name</a>
-            <nav aria-label="Main navigation">
-                <ul class="nav-list">
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </nav>
+  <a class="skip" href="#content">Skip to content</a>
+  <header id="home" class="container">
+    <a class="brand" href="#home"><span class="mark" aria-hidden="true">DC</span> Dexter Clark</a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main id="content">
+    <section class="container hero" aria-labelledby="hello">
+      <div>
+        <p class="label">Computer science student &nbsp; / &nbsp; Full Sail University</p>
+        <h1 id="hello">Hi, I’m<br>Dexter Clark<span>.</span></h1>
+        <p class="intro">I work in outbound shipping and build tools in C++. What happens when the screen says eight rolls of tape but you can only find two? That’s the problem behind my first inventory app.</p>
+        <div class="actions">
+          <a class="button" href="#projects">Explore NeverLack <span aria-hidden="true">↓</span></a>
+          <a class="link" href="assets/student-resume.pdf">Résumé <small>PDF</small></a>
         </div>
-    </header>
-
-    <main>
-        <section id="home" class="hero">
-            <div class="container hero-content">
-                <div>
-                    <p class="eyebrow">Student Developer Portfolio</p>
-                    <h1>Hello, I’m <span>Student Name</span>.</h1>
-                    <p class="hero-text">
-                        Replace this paragraph with a short professional introduction. Explain what kind of developer you are becoming, what you enjoy building, and what you hope to do next.
-                    </p>
-                    <div class="button-row">
-                        <a class="button primary" href="#projects">View My Projects</a>
-                        <a class="button secondary" href="assets/student-resume.pdf" target="_blank" rel="noopener">View Résumé</a>
-                    </div>
-                </div>
-
-                <img class="profile-image" src="images/profile-placeholder.svg" alt="Placeholder profile illustration">
-            </div>
-        </section>
-
-        <section id="about" class="section">
-            <div class="container narrow">
-                <p class="section-label">About Me</p>
-                <h2>Who I Am as a Developer</h2>
-                <p>
-                    Replace this paragraph with your developer story. You might discuss what led you to programming, the types of problems you enjoy solving, and how your skills have grown during the program.
-                </p>
-
-                <div class="skills-grid">
-                    <article class="info-card">
-                        <h3>Languages</h3>
-                        <p>C++, HTML, CSS</p>
-                    </article>
-
-                    <article class="info-card">
-                        <h3>Tools</h3>
-                        <p>Visual Studio, Git, GitHub</p>
-                    </article>
-
-                    <article class="info-card">
-                        <h3>Current Focus</h3>
-                        <p>Object-oriented programming, debugging, and clean code</p>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section id="projects" class="section alternate-background">
-            <div class="container">
-                <p class="section-label">Featured Work</p>
-                <h2>Projects</h2>
-                <p class="section-intro">
-                    Replace the sample information below with your own work. Add screenshots, explain what each project does, and describe your development process.
-                </p>
-
-                <div class="project-grid">
-                    <article class="project-card">
-                        <img src="images/project-placeholder.svg" alt="Placeholder screenshot for Project One">
-                        <div class="project-content">
-                            <p class="project-type">C++ Console Application</p>
-                            <h3>Project One Title</h3>
-                            <p>
-                                Write a brief overview of the project. Explain the purpose of the program and what the user can do with it.
-                            </p>
-
-                            <h4>Key Features</h4>
-                            <ul>
-                                <li>Describe one major feature.</li>
-                                <li>Describe another major feature.</li>
-                                <li>Describe your input validation or menu system.</li>
-                            </ul>
-
-                            <h4>What I Learned</h4>
-                            <p>
-                                Explain one challenge you faced, how you solved it, and what you learned from the process.
-                            </p>
-
-                            <div class="project-links">
-                                <a class="text-link" href="https://github.com/USERNAME/REPOSITORY" target="_blank" rel="noopener">View Repository</a>
-                                <a class="text-link" href="https://example.com" target="_blank" rel="noopener">Watch Demo</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="project-card">
-                        <img src="images/project-placeholder.svg" alt="Placeholder screenshot for Project Two">
-                        <div class="project-content">
-                            <p class="project-type">Additional Project</p>
-                            <h3>Project Two Title</h3>
-                            <p>
-                                Duplicate this card when you are ready to add more work. Replace all placeholder text, links, and images before submitting.
-                            </p>
-
-                            <h4>Key Features</h4>
-                            <ul>
-                                <li>Describe one major feature.</li>
-                                <li>Describe another major feature.</li>
-                                <li>Describe a technical improvement.</li>
-                            </ul>
-
-                            <h4>What I Learned</h4>
-                            <p>
-                                Explain how this project demonstrates your growth as a developer.
-                            </p>
-
-                            <div class="project-links">
-                                <a class="text-link" href="https://github.com/USERNAME/REPOSITORY" target="_blank" rel="noopener">View Repository</a>
-                                <a class="text-link" href="https://example.com" target="_blank" rel="noopener">Watch Demo</a>
-                            </div>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section id="contact" class="section">
-            <div class="container narrow contact-section">
-                <p class="section-label">Contact</p>
-                <h2>Let’s Connect</h2>
-                <p>
-                    Replace the links below with your professional profiles. Do not publish your home address, student ID, personal phone number, or other private information.
-                </p>
-
-                <div class="contact-links">
-                    <a class="button primary" href="https://github.com/USERNAME" target="_blank" rel="noopener">GitHub</a>
-                    <a class="button secondary" href="https://www.linkedin.com/in/USERNAME" target="_blank" rel="noopener">LinkedIn</a>
-                    <a class="button secondary" href="mailto:student@example.com">Professional Email</a>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="site-footer">
-        <div class="container">
-            <p>&copy; 2026 Student Name. Built with HTML, CSS, GitHub, and GitHub Pages.</p>
+      </div>
+      <img class="art" src="images/stock-count.svg" height="460" width="490" alt="A carton holds two rolls of blue tape. A stock ticket shows an original count of eight and a verified count of two.">
+    </section>
+    <section id="about">
+      <div class="container split">
+        <div>
+          <p class="label">About me</p>
+          <h2>From the warehouse to the code.</h2>
+          <p>Working with warehouse software gives me a reason to pay attention to small details. If a product ID is already taken, I want to know before I type its name, count and price. That’s a change I made in NeverLack.</p>
+          <p>My goal is to develop software that people can count on at work. Right now I’m learning how to test file errors and make it easier to recover from a failed save.</p>
         </div>
-    </footer>
+        <div id="skills">
+          <h2 class="label">Technical skills</h2>
+          <dl>
+            <div><dt>Languages</dt><dd>C++20, HTML, CSS</dd></div>
+            <div><dt>Tools</dt><dd>Visual Studio, MSBuild, Git and GitHub</dd></div>
+            <div><dt>Development</dt><dd>Classes, vectors, pointers, CSV file handling and input validation</dd></div>
+            <div><dt>Testing</dt><dd>Debugging, regression testing and recovery after a failed save</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+    <section id="projects" class="container">
+      <p class="label">Featured project &nbsp; / &nbsp; C++ console application</p>
+      <h2>NeverLack Inventory Manager</h2>
+      <p class="overview">I built this C++ console application for warehouse teams checking stock before they pick an order. A user can find a product, correct a count and save the updated inventory for the next shift.</p>
+      <div class="actions project-links">
+        <a class="button" href="https://youtu.be/ncf6HfMkVwI"><span aria-hidden="true">▶</span> Watch the demo</a>
+        <a class="link" href="https://github.com/lildexup/NeverLackInventory">View source <span aria-hidden="true">↗</span></a>
+      </div>
+      <p class="demo-note">In the four-minute demo, I correct Red Tape from 12 rolls to 7, then enter 8 for Blue Tape when it already has 8. Did that second entry cancel the first edit? I restart the app and check both counts.</p>
+      <div class="project-layout">
+        <figure>
+          <a href="images/search-and-report.jpeg" aria-label="Open the full-size search and low-stock console output">
+            <img width="2310" height="1503" src="images/search-and-report.jpeg" alt="The search for tApE finds Blue Tape and Red Tape. A low-stock report after the update lists only Blue Tape with two rolls.">
+          </a>
+          <figcaption>Separate Blue Tape test · Scripted inputs appear in gold. <a href="images/search-and-report.jpeg">Enlarge image <span aria-hidden="true">↗</span></a></figcaption>
+          <details>
+            <summary>Read the test results</summary>
+            <p>Searching for <code>tApE</code> found 8 rolls of Blue Tape and 12 of Red Tape. After I corrected Blue Tape to 2, the low-stock report showed only Blue Tape at a threshold of 2. That confirmed the report includes items exactly at the limit.</p>
+          </details>
+        </figure>
+        <div>
+          <h3>What you can do</h3>
+          <ul>
+            <li>Add a product and catch duplicate IDs before entering details.</li>
+            <li>Search by ID or part of a name, even with different capitalization.</li>
+            <li>Report items at or below a count you choose.</li>
+            <li>Correct a count, save it to CSV and reopen the file on your next visit.</li>
+          </ul>
+          <p class="tech">C++20 &nbsp;·&nbsp; Visual Studio &nbsp;·&nbsp; GitHub Projects</p>
+          <p>I separated the work across three classes. <code>Application</code> reads the menu choice, <code>Inventory</code> looks up the product and <code>Item</code> holds its quantity. Following that path helped me find where to catch a duplicate ID before the user enters the rest of the product details.</p>
+        </div>
+      </div>
+      <article class="case">
+        <p class="label">A test that mattered</p>
+        <h3>Can a user recover a stock correction after a failed save?</h3>
+        <p>The file said eight rolls. The shelf held two. Writing directly to the original file could put the last good count at risk. NeverLack writes to a temporary file first and replaces the original only after that write succeeds.</p>
+        <p>In a separate test folder, I blocked the save by creating a directory named <code>inventory.csv.tmp</code>. The original file still held eight and the app kept my edit in memory. I renamed the directory and chose Exit again to retry the save. When I reopened NeverLack, it showed two rolls.</p>
+        <p>I learned to test what a user can do after an error. Keeping the app open gave me a chance to save the correction without entering it twice.</p>
+        <div class="actions">
+          <a class="button" href="https://github.com/lildexup/NeverLackInventory/blob/main/docs/Milestone4.md">Read the test notes <span aria-hidden="true">↗</span></a>
+          <a class="link" href="images/save-and-restart.png">See the restart test</a>
+        </div>
+      </article>
+    </section>
+    <section id="contact">
+      <div class="container">
+        <p class="label">Contact &nbsp; / &nbsp; Dexter Clark</p>
+        <h2>Let’s talk about software.</h2>
+        <p>I’m interested in C++ projects, testing and tools for warehouse teams.</p>
+        <div class="actions">
+          <a class="button email" href="mailto:dexterclark2000@gmail.com">dexterclark2000@gmail.com</a>
+          <a class="link" href="https://github.com/lildexup">GitHub · lildexup <span aria-hidden="true">↗</span></a>
+          <a class="link" href="assets/student-resume.pdf">View résumé <small>PDF</small></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="container"><span>© 2026 Dexter Clark</span><a href="#home">Back to top ↑</a></footer>
 </body>
 </html>
